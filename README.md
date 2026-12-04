@@ -1,6 +1,6 @@
 # uchat-lib-sqlite
 
-Prebuilt Microsoft.Data.Sqlite and SQLitePCLRaw assemblies for the uchat server, taken from the official NuGet packages, with the win-x64 native e_sqlite3.dll.
+Prebuilt Microsoft.Data.Sqlite and SQLitePCLRaw assemblies for the uchat server, taken from the official NuGet packages, with the win-x64 and linux-x64 native e_sqlite3 libraries.
 
 Files are kept as they are inside each package, in `<PackageId>/<version>/` folders. Every package folder has its license file.
 
